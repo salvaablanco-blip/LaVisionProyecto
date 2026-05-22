@@ -1,0 +1,153 @@
+[gd_scene format=3 uid="uid://pu00le001"]
+
+[ext_resource type="Script" uid="uid://cg2fn7tyc7oin" path="res://scripts/ScenePuzzle.gd" id="1"]
+[ext_resource type="Script" uid="uid://d17ublxusxuuk" path="res://scripts/BackButton.gd" id="2"]
+
+[node name="ScenePuzzle" type="Control" unique_id=1730689737]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="BackgroundRect" type="ColorRect" parent="." unique_id=2125867390]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.031, 0.02, 0.039, 1)
+
+[node name="BackgroundTex" type="TextureRect" parent="." unique_id=2013239064]
+modulate = Color(1, 1, 1, 0.4)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+stretch_mode = 5
+
+[node name="Overlay" type="ColorRect" parent="." unique_id=746821486]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0.55)
+
+[node name="PuzzleTitle" type="Label" parent="." unique_id=585137986]
+z_index = 50
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -200.0
+offset_top = 22.0
+offset_right = 200.0
+offset_bottom = 60.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.9, 0.55, 1, 1)
+theme_override_font_sizes/font_size = 28
+text = "El Cofre Final"
+horizontal_alignment = 1
+
+[node name="ChestLabel" type="Label" parent="." unique_id=1292259075]
+z_index = 50
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -50.0
+offset_top = 65.0
+offset_right = 50.0
+offset_bottom = 145.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 72
+text = "📦"
+horizontal_alignment = 1
+
+[node name="HintLabel" type="Label" parent="." unique_id=1233163814]
+z_index = 50
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -290.0
+offset_top = 179.0
+offset_right = 290.0
+offset_bottom = 269.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.75, 0.55, 0.95, 1)
+theme_override_font_sizes/font_size = 12
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="CodeInputsHBox" type="HBoxContainer" parent="." unique_id=480770545]
+z_index = 60
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -186.0
+offset_top = 429.0
+offset_right = 186.0
+offset_bottom = 497.0
+grow_horizontal = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="ErrorLabel" type="Label" parent="." unique_id=1024542148]
+z_index = 60
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -250.0
+offset_top = 511.0
+offset_right = 250.0
+offset_bottom = 535.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.95, 0.3, 0.3, 1)
+theme_override_font_sizes/font_size = 13
+horizontal_alignment = 1
+
+[node name="OpenButton" type="Button" parent="." unique_id=163904344]
+z_index = 60
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -110.0
+offset_top = 551.0
+offset_right = 110.0
+offset_bottom = 587.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.88, 0.68, 1, 1)
+text = "Abrir cofre 🔓"
+
+[node name="SolveButton" type="Button" parent="." unique_id=1921947949]
+z_index = 60
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -150.0
+offset_top = 341.0
+offset_right = 150.0
+offset_bottom = 377.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 0.88, 0.3, 1)
+text = "Resolver el enigma ✨"
+
+[node name="BackButton" type="Button" parent="." unique_id=492729402]
+z_index = 50
+layout_mode = 0
+script = ExtResource("2")

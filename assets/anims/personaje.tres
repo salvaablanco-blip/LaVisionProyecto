@@ -1,0 +1,39 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bys3yfhwg7duu"]
+
+[ext_resource type="Texture2D" uid="uid://cjbno714axkj5" path="res://assets/personaje/9.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://cmvnmm70baakr" path="res://assets/personaje/10.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://do7igb1mhp3s4" path="res://assets/personaje/11.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://c8hkm28w6e1xl" path="res://assets/personaje/12.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://cxibdfad55cma" path="res://assets/personaje/13.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://c2f8lx7jlvjc0" path="res://assets/personaje/14.png" id="6"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 8.0
+}]

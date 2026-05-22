@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://character001"]
+
+[ext_resource type="Script" uid="uid://dgqow2cciihor" path="res://scripts/SceneCharacter.gd" id="1"]
+[ext_resource type="Script" uid="uid://d17ublxusxuuk" path="res://scripts/BackButton.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://c0pokvxpmn0iy" path="res://assets/images/fondoMenu.png" id="2_h54yx"]
+[ext_resource type="Texture2D" uid="uid://tswsh88idp8l" path="res://assets/images/textoPersonaje.png" id="3_ntqby"]
+
+[node name="SceneCharacter" type="Control" unique_id=1397126167]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="fondo" type="TextureRect" parent="." unique_id=1067988250]
+layout_mode = 0
+offset_left = -370.0
+offset_top = -161.0
+offset_right = 1630.0
+offset_bottom = 964.0
+texture = ExtResource("2_h54yx")
+
+[node name="textoPersonaje" type="TextureRect" parent="." unique_id=781699727]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 506.0
+offset_top = 45.0
+offset_right = 2506.0
+offset_bottom = 2045.0
+scale = Vector2(0.35, 0.35)
+texture = ExtResource("3_ntqby")
+
+[node name="TitleLabel" type="Label" parent="." unique_id=1257497651]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -200.0
+offset_top = 30.0
+offset_right = 200.0
+offset_bottom = 75.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 32
+text = "Personaje"
+horizontal_alignment = 1
+
+[node name="CharSprite" type="AnimatedSprite2D" parent="." unique_id=1369609188]
+position = Vector2(308, 379)
+scale = Vector2(1.1, 1.1)
+animation = &""
+autoplay = "360"
+
+[node name="BackButton" type="Button" parent="." unique_id=1925975893]
+layout_mode = 0
+script = ExtResource("2")

@@ -1,0 +1,42 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://reccs0qf02f1"]
+
+[ext_resource type="Texture2D" uid="uid://hlf4gh6r01xn" path="res://assets/personaje360/14.png" id="1_glccg"]
+[ext_resource type="Texture2D" uid="uid://bsrthyfaulcsb" path="res://assets/personaje360/15.png" id="2_7d47s"]
+[ext_resource type="Texture2D" uid="uid://3pe5casnnt3f" path="res://assets/personaje360/16.png" id="3_pard5"]
+[ext_resource type="Texture2D" uid="uid://b5yyg6nx5qf50" path="res://assets/personaje360/17.png" id="4_gbu2d"]
+[ext_resource type="Texture2D" uid="uid://bhirdam07xoxr" path="res://assets/personaje360/18.png" id="5_3c4c5"]
+[ext_resource type="Texture2D" uid="uid://cllu2jp5l443b" path="res://assets/personaje360/17invertido.png" id="6_5hb6q"]
+[ext_resource type="Texture2D" uid="uid://k8l7crqoco0" path="res://assets/personaje360/16invertido.png" id="7_fyv0c"]
+[ext_resource type="Texture2D" uid="uid://dgekwwbbcj8gn" path="res://assets/personaje360/15invertido.png" id="8_i7d48"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_glccg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_7d47s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_pard5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_gbu2d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_3c4c5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_5hb6q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_fyv0c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_i7d48")
+}],
+"loop": true,
+"name": &"360",
+"speed": 6.0
+}]

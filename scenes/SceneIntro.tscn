@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://intro001"]
+
+[ext_resource type="Script" uid="uid://clfp6pkmurqer" path="res://scripts/SceneIntro.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://d12plpwmygfjh" path="res://assets/botones/creadoSalva.png" id="2_qyq4v"]
+
+[node name="SceneIntro" type="Control" unique_id=329913642]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="BackgroundRect" type="ColorRect" parent="." unique_id=1226249424]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.039, 0.02, 0.063, 1)
+
+[node name="BackgroundTex" type="TextureRect" parent="." unique_id=1141698369]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+stretch_mode = 5
+
+[node name="Character" type="AnimatedSprite2D" parent="." unique_id=824897440]
+z_index = 10
+position = Vector2(-120, 400)
+scale = Vector2(0.3, 0.3)
+
+[node name="TitleLabel" type="Label" parent="." unique_id=18828884]
+z_index = 20
+layout_mode = 1
+anchors_preset = -1
+offset_left = 397.0
+offset_top = -83.0
+offset_right = 897.0
+offset_bottom = 17.0
+theme_override_colors/font_color = Color(0.9, 0.55, 1, 1)
+theme_override_colors/font_outline_color = Color(0.3, 0.05, 0.55, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 52
+text = "La Visión"
+horizontal_alignment = 1
+
+[node name="creadoSalva" type="TextureRect" parent="." unique_id=1668006823]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 393.0
+offset_top = 716.0
+offset_right = 893.0
+offset_bottom = 1116.0
+texture = ExtResource("2_qyq4v")
+
+[node name="FadeRect" type="ColorRect" parent="." unique_id=714906822]
+modulate = Color(1, 1, 1, 0)
+z_index = 100
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = 3.0
+offset_right = 5.0
+offset_bottom = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
